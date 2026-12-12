@@ -101,7 +101,7 @@ export default function Hero() {
               />
               <div className="portrait-glow relative overflow-hidden rounded-[1.6rem] border border-white/10 bg-ink-850">
                 <Image
-                  src="/saket-portrait.jpg"
+                  src="/saket-portrait.jpeg"
                   alt="Portrait of Saket Mani Trivedi"
                   width={600}
                   height={900}
